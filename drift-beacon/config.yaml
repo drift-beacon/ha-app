@@ -1,5 +1,5 @@
 name: Drift Beacon
-version: "0.3.0"
+version: "0.3.1"
 # Pulled as image:version, the multi-arch image core's publish-server.sh pushes. Core's own copy has no image,
 # so a local /addons copy builds instead.
 image: ghcr.io/rshallam/drift-beacon-server
