@@ -11,6 +11,9 @@ configuration:
   trusted_origins:
     name: Trusted origins
     description: Extra browser origins allowed to use the hub, comma-separated. Only needed behind a reverse proxy that rewrites Host.
+  private_plugin_catalogues:
+    name: Allow private GitHub catalogues
+    description: Allow the hub owner to connect private GitHub repositories when plugin isolation is available. Turning this off keeps saved access and installed plugins but suspends authenticated refreshes and downloads.
   log_level:
     name: Log level
 network:

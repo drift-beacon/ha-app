@@ -1,5 +1,5 @@
 name: Drift Beacon
-version: "0.3.1"
+version: "0.4.0"
 # Pulled as image:version, the multi-arch image core's publish-server.sh pushes. Core's own copy has no image,
 # so a local /addons copy builds instead.
 image: ghcr.io/rshallam/drift-beacon-server
@@ -43,9 +43,11 @@ schema:
   keyfile: str?
   # PLUGIN_UI_TRUSTED_ORIGINS: browser origins besides the app's own.
   trusted_origins: str?
+  private_plugin_catalogues: bool
   # LOG_LEVEL: debug adds Debug lines to the log. Warnings and errors are always logged, and the server refuses to start
   # on any other value, so the list holds exactly the two it accepts. Required with a default, so the form shows it.
   log_level: list(info|debug)
 options:
   mdns_hostname: driftbeacon
   log_level: info
+  private_plugin_catalogues: true
