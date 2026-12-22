@@ -1,3 +1,9 @@
+# 0.4.2
+
+You can edit a pending activity, category or schedule by touch and voice in the same call. GPT Live receives your edits quietly. Each revision needs fresh approval.
+
+Update the hub first, then refresh the plugin catalogue and install **GPT Live 0.1.6**. The editable forms require a mobile build with shared draft support. If you are upgrading from before hub 0.4.1 or GPT Live 0.1.4, read the backup and migration notes below before updating.
+
 # 0.4.1
 
 **Before updating the hub or plugins, take a full Home Assistant backup.** If you use GPT Live, copy any saved notes and commitments you want to keep. GPT Live 0.1.4 clears them on first use. Settings and manual modes are preserved.
