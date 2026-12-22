@@ -1,3 +1,11 @@
+# 0.4.3
+
+Update the hub first, then refresh the plugin catalogue and install **GPT Live 0.1.8**. If you are upgrading from before hub 0.4.1 or GPT Live 0.1.4, read the backup and migration notes below before updating.
+
+Gleam can save requested changes immediately, including editing an existing schedule in place. Ask for a draft if you want to review it first. Destructive actions such as deleting a schedule still require confirmation.
+
+The updated mobile app shows the saved item during the call. Choose **Edit** to make another change or **Done** to dismiss it. The mobile update ships separately.
+
 # 0.4.2
 
 You can edit a pending activity, category or schedule by touch and voice in the same call. GPT Live receives your edits quietly. Each revision needs fresh approval.
